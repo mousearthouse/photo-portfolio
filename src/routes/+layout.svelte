@@ -141,9 +141,10 @@
 
 	nav {
 		position: fixed;
+		display: flex;
 		top: 2vh;
 		right: 3vw;
-		gap: 4vw;
+		gap: 20px;
 	}
 
 	.middle {
@@ -171,7 +172,8 @@
 		justify-content: center;
 		align-items: center;
 		padding: 12px;
-		margin-bottom: 3vh;
+		margin-bottom: 2vh;
+		gap: 10px;
 	}
 
 	footer a {

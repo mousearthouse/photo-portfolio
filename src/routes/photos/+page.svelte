@@ -64,10 +64,6 @@
                     {/if}
 
                     <h2>{shooting.title}</h2>
-
-                    <span>
-                        {shooting.photos?.length ?? 0} photos
-                    </span>
                 </a>
             {/each}
         </section>
